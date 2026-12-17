@@ -12,4 +12,4 @@ SQL · PL/SQL · Python · Java · R · pandas · MongoDB · Neo4j · Power BI
 ## Qué busco
 Una pasantía donde aprender de un equipo y aportar lo que sé.
 
-📫 Me encontrás en [LinkedIn](https://www.linkedin.com/in/TU-USUARIO)
+📫 Me encontrás en [LinkedIn](https://www.linkedin.com/in/agostina-bertini)
